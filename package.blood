@@ -1,0 +1,6 @@
+Package {
+    name: "bloodjq"
+    version: "0.1.0"
+    entry: "bloodjq.main"
+    ffi: Ffi {}
+}
